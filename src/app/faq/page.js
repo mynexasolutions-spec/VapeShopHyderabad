@@ -1,9 +1,10 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { SITE, SEO_INDEXABLE, abs, canonical, toJsonLd, waLink } from '../../data/site';
 
 export const metadata = {
-  title: { absolute: 'FAQ | Vape Shop Gurugram – Ordering, Delivery, Payment & Flavours' },
-  description: 'Answers to common questions about ordering, delivery time, cash on delivery, UPI payment, product authenticity and flavours at Vape Shop Gurugram (Gurgaon).',
+  title: { absolute: 'FAQ | Vape Shop Hyderabad – Ordering, Delivery, Payment & Flavours' },
+  description: 'Answers to common questions about ordering, delivery time, cash on delivery, UPI payment, product authenticity and flavours at Vape Shop Hyderabad (Hyderabad).',
   alternates: canonical('/faq'),
 };
 
@@ -12,9 +13,9 @@ const FAQ_GROUPS = [
     group: 'Ordering & Delivery',
     items: [
       { q: 'How do I place an order?', a: 'Browse the shop, pick a product and tap "Buy on WhatsApp", or add multiple items to the cart and send one combined order. There is no account or checkout form — everything is confirmed directly with our team on WhatsApp.' },
-      { q: 'How long does delivery take in Gurugram?', a: 'Most central areas — Cyber City, Cyber Hub, Golf Course Road, MG Road, Sohna Road — get 30-40 minute express delivery. Outer or newly developed sectors may take a little longer; we confirm the exact window on WhatsApp before you order.' },
-      { q: 'Do you deliver to every area of Gurugram?', a: 'We cover Cyber City & DLF, the Golf Course Belt, Sohna Road & South Gurugram, and Old & New Gurugram. See the full list on our Delivery Areas page, or message us your pincode to confirm.' },
-      { q: 'Can I order from outside Gurugram for delivery there?', a: 'Yes. Message us the delivery address in Gurugram even if you are ordering remotely — we coordinate delivery and payment directly with you on WhatsApp.' },
+      { q: 'How long does delivery take in Hyderabad?', a: 'Most central areas — HITEC City, Madhapur, Gachibowli, Jubilee Hills, Banjara Hills — get 30-40 minute express delivery. Outer or newly developed sectors may take a little longer; we confirm the exact window on WhatsApp before you order.' },
+      { q: 'Do you deliver to every area of Hyderabad?', a: 'We cover West & IT Corridor, Central & Luxury Belt, Secunderabad & North, and South & East Hyderabad. See the full list on our Delivery Areas page, or message us your pincode to confirm.' },
+      { q: 'Can I order from outside Hyderabad for delivery there?', a: 'Yes. Message us the delivery address in Hyderabad even if you are ordering remotely — we coordinate delivery and payment directly with you on WhatsApp.' },
       { q: 'Is delivery discreet?', a: 'Yes, every order is packed discreetly with no branding that reveals the contents.' },
     ],
   },
@@ -62,25 +63,38 @@ export default function FaqPage() {
 
       <section className="ab-hero loc-hero">
         <div className="ab-hero-glow" aria-hidden="true"></div>
-        <div className="ab-container">
-          <nav className="pd-breadcrumb" aria-label="Breadcrumb">
-            <Link href="/">Home</Link>
-            <span>/</span>
-            <span className="current">FAQ</span>
-          </nav>
-          <span className="ab-pill">Help Centre</span>
-          <h1 className="ab-title">
-            Frequently Asked <span>Questions</span>
-          </h1>
-          <p className="ab-lead">
-            Everything about ordering, delivery, payment and our products at Vape Shop Gurugram (Gurgaon). Can&apos;t
-            find your answer? Ask us directly on WhatsApp.
-          </p>
-          <div className="ab-btn-row">
-            <a href={waLink('Hi, I have a question that is not in your FAQ.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
-              Ask on WhatsApp
-            </a>
-            <Link href="/blog" className="ab-btn ab-btn-primary">Read Our Blog</Link>
+        <div className="ab-container ab-hero-grid">
+          <div className="ab-hero-text">
+            <nav className="pd-breadcrumb" aria-label="Breadcrumb">
+              <Link href="/">Home</Link>
+              <span>/</span>
+              <span className="current">FAQ</span>
+            </nav>
+            <span className="ab-pill">Help Centre</span>
+            <h1 className="ab-title">
+              Frequently Asked <span>Questions</span>
+            </h1>
+            <p className="ab-lead">
+              Everything about ordering, delivery, payment and our products at Vape Shop Hyderabad (Hyderabad). Can&apos;t
+              find your answer? Ask us directly on WhatsApp.
+            </p>
+            <div className="ab-btn-row">
+              <a href={waLink('Hi, I have a question that is not in your FAQ.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
+                Ask on WhatsApp
+              </a>
+              <Link href="/blog" className="ab-btn ab-btn-primary">Read Our Blog</Link>
+            </div>
+          </div>
+          <div className="ab-hero-visual">
+            <Image
+              src="/assets/faq-hero.png"
+              alt="Mint ice disposable vape device with fresh mint leaves and ice cubes"
+              width={1225}
+              height={1284}
+              sizes="(max-width: 900px) 100vw, 45vw"
+              style={{ maxHeight: '460px', width: 'auto', margin: '0 auto', objectFit: 'contain' }}
+              priority
+            />
           </div>
         </div>
       </section>
@@ -107,7 +121,7 @@ export default function FaqPage() {
           <h2>Still Have Questions?</h2>
           <p>Message us directly on WhatsApp — our team replies 24/7 with order and delivery help.</p>
           <div className="ab-btn-row ab-btn-row-center">
-            <a href={waLink('Hi, I have a question for Vape Shop Gurugram.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
+            <a href={waLink('Hi, I have a question for Vape Shop Hyderabad.')} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
               Ask on WhatsApp
             </a>
             <Link href="/contact" className="ab-btn ab-btn-primary">Contact Us</Link>
