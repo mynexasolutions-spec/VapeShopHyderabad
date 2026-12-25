@@ -18,7 +18,7 @@ export const posts = [
     date: '2026-01-05',
     readTime: '7 min read',
     heroImage: '/assets/hero-fruity.webp',
-    heroImageAlt: 'Assorted fruity disposable vape flavours available for order in Hyderabad and Hyderabad',
+    heroImageAlt: 'Assorted fruity disposable vape flavours available for order in Hyderabad',
     excerpt: 'From Double Mango to Blue Razz Ice — the disposable vape flavours Hyderabad keeps reordering, and where each one fits your taste.',
     keywords: ['best vape flavours hyderabad', 'vape flavours hyderabad', 'fruity vape flavours', 'elf bar flavours hyderabad', 'aaok flavours hyderabad', 'disposable vape flavours india'],
     body: [
@@ -73,7 +73,7 @@ export const posts = [
     excerpt: 'Ordering a vape online in Hyderabad does not need an account or a checkout page — just WhatsApp. Here is the exact process, from browsing to delivery.',
     keywords: ['order vape online hyderabad', 'vape delivery hyderabad', 'buy vape online near me', 'whatsapp vape order hyderabad', 'cash on delivery vape hyderabad'],
     body: [
-      { type: 'p', text: "A lot of people searching for a vape shop in Hyderabad or Hyderabad expect a typical e-commerce checkout — add to cart, enter card details, wait for a confirmation email. We do it differently, and once you have ordered once, you will see why it is faster: everything runs through WhatsApp, with real humans confirming stock and delivery time in minutes." },
+      { type: 'p', text: "A lot of people searching for a vape shop in Hyderabad expect a typical e-commerce checkout — add to cart, enter card details, wait for a confirmation email. We do it differently, and once you have ordered once, you will see why it is faster: everything runs through WhatsApp, with real humans confirming stock and delivery time in minutes." },
       { type: 'h2', text: 'Step 1: Browse and pick your product' },
       { type: 'p', text: "Head to our shop page and filter by brand — Elf Bar, AAOK, IGET, VOOPOO vape kits or Terea. Each product page shows the flavour, puff count and price. If you are not sure what to pick, our flavour guide and brand comparison posts on this blog can help narrow it down." },
       { type: 'h2', text: 'Step 2: Tap "Buy on WhatsApp"' },
@@ -110,7 +110,7 @@ export const posts = [
     date: '2026-02-10',
     readTime: '6 min read',
     heroImage: '/assets/products/elf-bar-ice-king-pro-grape-ice.webp',
-    heroImageAlt: 'ELF BAR ICE KING PRO Grape Ice disposable vape, available for order in Hyderabad and Hyderabad',
+    heroImageAlt: 'ELF BAR ICE KING PRO Grape Ice disposable vape, available for order in Hyderabad',
     excerpt: 'ELF BAR has four different ranges on our shelves. Here is what separates Raya D3 Pro, Ice King Pro, FS18000 and TE6000 — and which one suits you.',
     keywords: ['elf bar flavours', 'elf bar hyderabad', 'elf bar raya d3 pro', 'elf bar ice king pro', 'elf bar te6000 flavours', 'elf bar fs18000'],
     body: [
@@ -482,7 +482,7 @@ export const posts = [
     date: '2026-10-06',
     readTime: '4 min read',
     heroImage: '/assets/products/terea-heated-tobacco-sticks.webp',
-    heroImageAlt: 'TEREA heated tobacco sticks for IQOS ILUMA devices, available for order in Hyderabad and Hyderabad',
+    heroImageAlt: 'TEREA heated tobacco sticks for IQOS ILUMA devices, available for order in Hyderabad',
     excerpt: 'TEREA sticks work only with IQOS ILUMA devices and are a different product category entirely from disposable vapes. Here is what to know before ordering.',
     keywords: ['terea hyderabad', 'iqos iluma india', 'heated tobacco sticks', 'terea sticks buy online', 'iqos hyderabad'],
     body: [
@@ -513,7 +513,7 @@ export const posts = [
     date: '2026-11-20',
     readTime: '4 min read',
     heroImage: '/assets/hero-lineup.webp',
-    heroImageAlt: 'Vape products ready for cash on delivery or UPI payment order in Hyderabad and Hyderabad',
+    heroImageAlt: 'Vape products ready for cash on delivery or UPI payment order in Hyderabad',
     excerpt: 'No checkout page, no saved card. Here is how cash on delivery and UPI actually work when you order a vape from us online.',
     keywords: ['cod vape hyderabad', 'upi payment vape', 'buy vape without website checkout', 'vape payment options hyderabad', 'pay on delivery vape'],
     body: [

@@ -60,7 +60,8 @@ export default function PrivacyPolicyPage() {
           <h2>Contact Us</h2>
           <p>
             Questions about this policy can be sent to us directly on{' '}
-            <a href={waLink('Hi, I have a question about your privacy policy.')} target="_blank" rel="noreferrer">WhatsApp</a>.
+            <a href={waLink('Hi, I have a question about your privacy policy.')} target="_blank" rel="noreferrer">WhatsApp</a>{' '}
+            or by email at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
           </p>
         </div>
       </section>

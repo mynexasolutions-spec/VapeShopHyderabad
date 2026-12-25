@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { canonical } from '../../data/site';
+import { canonical, waLink } from '../../data/site';
 
 export const metadata = {
   title: { absolute: "About Us | Our Story & QR Authenticity Promise" },
@@ -66,7 +66,7 @@ export default function AboutPage() {
             </p>
             <div className="ab-btn-row">
               <Link href="/shop" className="ab-btn ab-btn-primary">Explore All Vapes</Link>
-              <a href="https://wa.me/919664366017" target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
+              <a href={waLink()} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d={WA_PATH} /></svg>
                 Order on WhatsApp
               </a>
@@ -175,7 +175,7 @@ export default function AboutPage() {
           </p>
           <div className="ab-btn-row ab-btn-row-center">
             <Link href="/shop" className="ab-btn ab-btn-primary">Explore All Vapes in Hyderabad</Link>
-            <a href="https://wa.me/919664366017" target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
+            <a href={waLink()} target="_blank" rel="noreferrer" className="ab-btn ab-btn-wa">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d={WA_PATH} /></svg>
               Order on WhatsApp
             </a>

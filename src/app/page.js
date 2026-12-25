@@ -6,9 +6,9 @@ import { BoltIcon, CartIcon, CashIcon, DiamondIcon, GemIcon, PinIcon, RocketIcon
 import { products } from '../data/products';
 import { locations } from '../data/locations';
 import { landings } from '../data/landings';
-import { SITE, SEO_INDEXABLE, OG_IMAGE, abs, canonical, shareImages, toJsonLd } from '../data/site';
+import { SITE, SEO_INDEXABLE, OG_IMAGE, abs, canonical, shareImages, toJsonLd, waLink } from '../data/site';
 
-const HOME_TITLE = "Vape Shop Hyderabad & Hyderabad | 30-40 Min Delivery (COD)";
+const HOME_TITLE = "Vape Shop Hyderabad | 30-40 Min Delivery (COD)";
 const HOME_DESCRIPTION = "Trusted vape shop near you in Hyderabad (Telangana). 100% original Elf Bar, AAOK, IGET, VOOPOO & TEREA at best prices. 30-40 min delivery, COD & UPI.";
 
 export const metadata = {
@@ -142,7 +142,7 @@ export default function Home() {
               </ul>
               <div className="jp-hero-cta">
                 <Link href="/shop" className="jp-hero-btn">SHOP NOW</Link>
-                <a href="https://wa.me/919664366017" target="_blank" rel="noreferrer" className="jp-hero-btn jp-hero-btn-ghost">ORDER ON WHATSAPP</a>
+                <a href={waLink()} target="_blank" rel="noreferrer" className="jp-hero-btn jp-hero-btn-ghost">ORDER ON WHATSAPP</a>
               </div>
             </div>
           </div>

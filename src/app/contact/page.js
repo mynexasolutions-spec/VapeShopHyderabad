@@ -5,7 +5,7 @@ import { PinIcon } from '../Icons';
 
 export const metadata = {
   title: { absolute: 'Contact Us | Vape Shop Hyderabad – WhatsApp Order & Delivery Help' },
-  description: 'Contact Vape Shop Hyderabad for orders, delivery questions or support. WhatsApp +91 96643 66017, 24/7. Serving HITEC City, Gachibowli, Jubilee Hills, Banjara Hills and all of Hyderabad (Telangana).',
+  description: 'Contact Vape Shop Hyderabad for orders, delivery questions or support. WhatsApp +91 92521 99767 or email manojkumarsk462@gmail.com, 24/7. Serving HITEC City, Gachibowli, Jubilee Hills, Banjara Hills and all of Hyderabad (Telangana).',
   alternates: canonical('/contact'),
 };
 
@@ -123,6 +123,7 @@ export default function ContactPage() {
           </p>
           <p>
             Phone / WhatsApp: <a href={waLink('Hi, I want to order a vape.')} target="_blank" rel="noreferrer">{SITE.phoneDisplay}</a><br />
+            Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a><br />
             Hours: Open 24/7 for WhatsApp orders
           </p>
           <p>

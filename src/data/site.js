@@ -6,14 +6,19 @@ export const SITE = {
   // Live domain (no trailing slash). Can be overridden with NEXT_PUBLIC_SITE_URL in the host's env settings.
   // Used for canonical URLs, sitemap, robots.txt, share images and schema.
   // If empty, those absolute-URL features are skipped.
-  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.vapestoregurugram.in').replace(/\/+$/, ''),
+  url: (
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : '') ||
+    'https://vape-shop-hyderabad-rose.vercel.app'
+  ).replace(/\/+$/, ''),
   city: 'Hyderabad',
   cityAlt: 'Secunderabad',
   state: 'Telangana',
   stateCode: 'IN-TG',
-  phoneDisplay: '+91 96643 66017',
-  phoneE164: '+919664366017',
-  whatsapp: '919664366017',
+  phoneDisplay: '+91 92521 99767',
+  phoneE164: '+919252199767',
+  whatsapp: '919252199767',
+  email: 'manojkumarsk462@gmail.com',
   address: {
     // TODO: replace with the exact shop address (must match the Google Business Profile).
     street: 'HITEC City, Madhapur',
