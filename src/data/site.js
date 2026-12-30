@@ -15,9 +15,9 @@ export const SITE = {
   cityAlt: 'Secunderabad',
   state: 'Telangana',
   stateCode: 'IN-TG',
-  phoneDisplay: '+91 92521 99767',
-  phoneE164: '+919252199767',
-  whatsapp: '919252199767',
+  phoneDisplay: '+91 82908 61849',
+  phoneE164: '+918290861849',
+  whatsapp: '918290861849',
   email: 'manojkumarsk462@gmail.com',
   address: {
     // TODO: replace with the exact shop address (must match the Google Business Profile).

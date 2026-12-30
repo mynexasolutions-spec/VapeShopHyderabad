@@ -5,7 +5,7 @@ import { PinIcon } from '../Icons';
 
 export const metadata = {
   title: { absolute: 'Contact Us | Vape Shop Hyderabad – WhatsApp Order & Delivery Help' },
-  description: 'Contact Vape Shop Hyderabad for orders, delivery questions or support. WhatsApp +91 92521 99767 or email manojkumarsk462@gmail.com, 24/7. Serving HITEC City, Gachibowli, Jubilee Hills, Banjara Hills and all of Hyderabad (Telangana).',
+  description: `Contact Vape Shop Hyderabad for orders, delivery questions or support. WhatsApp ${SITE.phoneDisplay} or email ${SITE.email}, 24/7. Serving HITEC City, Gachibowli, Jubilee Hills, Banjara Hills and all of Hyderabad (Telangana).`,
   alternates: canonical('/contact'),
 };
 
